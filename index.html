@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alata&family=Bai+Jamjuree&family=Josefin+Sans:ital,wght@0,300;1,300&family=Poppins&family=Raleway:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/script.js"></script>
+    <title>VideoGraph website</title>
+  </head>
+  <body class="bg-dark text-white overflow-x-hidden">
+    <section class="bg-hero">
+      <!-- Navbar -->
+      <div class="container max-w-6xl mx-auto px-6 py-6">
+        <!-- Logo/Menu/socials -->
+        <nav
+          id="home"
+          class="container flex items-center justify-between text-center mx-auto"
+        >
+          <!-- Logo -->
+          <h2 class="logo">VideoGraphy</h2>
+
+          <!-- Menu -->
+          <div
+            class="hidden items-center text-center space-x-4 md:flex z-10 text-white"
+          >
+            <a
+              href="#home"
+              class="font-bold hover:opacity-80 hover:border-b-2 duration-75"
+              >Home</a
+            >
+            <a
+              href="#services"
+              class="font-bold hover:opacity-80 hover:border-b-2 duration-75"
+              >Services</a
+            >
+            <a
+              href="#blog"
+              class="font-bold hover:opacity-80 hover:border-b-2 duration-75"
+              >Blog</a
+            >
+            <a
+              href="#gallery"
+              class="font-bold hover:opacity-80 hover:border-b-2 duration-75"
+              >Gallery</a
+            >
+          </div>
+
+          <!-- Socials -->
+          <div class="hidden items-center z-20 text-white space-x-4 md:flex">
+            <i class="fa-brands fa-facebook hover:scale-150 cursor-pointer"></i>
+            <i
+              class="fa-brands fa-x-twitter hover:scale-150 cursor-pointer"
+            ></i>
+            <i class="fa-brands fa-github hover:scale-150 cursor-pointer"></i>
+            <i
+              class="fa-brands fa-instagram hover:scale-150 cursor-pointer"
+            ></i>
+          </div>
+
+          <!-- Hamburger -->
+          <button
+            id="menu-btn"
+            class="top-0 z-50 block md:hidden text-white focus:outline-none hamburger"
+          >
+            <span class="hamburger-top"></span>
+            <span class="hamburger-middle"></span>
+            <span class="hamburger-bottom"></span>
+          </button>
+
+          <!-- Mobile Menu -->
+          <div
+            id="menu"
+            class="fixed hidden inset-0 flex-col items-center self-end w-full h-full m-h-screen px-6 py-1 pt-24 pb-4 tracking-widest text-white uppercase divide-y divide-gray-500 opacity-90 bg-[rgba(0,0,0,0.69)] z-40"
+          >
+            <div class="w-full py-3 text-center">
+              <a href="#home" class="block hover:text-red-300">Home</a>
+            </div>
+            <div class="w-full py-3 text-center">
+              <a href="#services" class="block hover:text-red-300">Services</a>
+            </div>
+            <div class="w-full py-3 text-center">
+              <a href="#blog" class="block hover:text-red-300">blog</a>
+            </div>
+            <div class="w-full py-3 text-center">
+              <a href="#gallery" class="block hover:text-red-300">Gallery</a>
+            </div>
+          </div>
+        </nav>
+      </div>
+
+      <div
+        class="flex flex-col container mx-auto text-center max-w-6xl pt-32 text-white space-y-4 md:text-start"
+      >
+        <h1 class="font-alata text-6xl font-extrabold z-10">
+          For website and video editing
+        </h1>
+        <p class="z-10 font-bold">
+          Professional videography that brings your vision to life — weddings,
+          events, commercials, and more.
+        </p>
+        <div
+          class="z-10 font-alata text-xl md:ml-2 text-bold cursor-pointer px-8 py-2 rounded-xl border mx-auto hover:scale-105"
+        >
+          <a href="">See More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+      <div
+        class="flex flex-col items-start justify-center my-16 mb-4 space-y-8 ml-4 uppercase md:mx-auto md:items-center"
+      >
+        <p class="font-bold text-3xl font-serif">Our Services</p>
+        <div class="mb-8">
+          <h1 class="mb-2">What We Do ?</h1>
+          <div class="border-b-4 border-cyan-300"></div>
+        </div>
+        <span class="font-base text-gray-300 max-w-2xl md:text-center">
+          If you hire a videographer of our team you will get a video
+          professional to make a custom video for your business and, once the
+          project is over.
+        </span>
+        <div
+          class="font-bold font-mono rounded-lg hover:border-2 py-4 hover:border-cyan-300"
+        >
+          <a href="#" class="px-4">View all service</a>
+        </div>
+      </div>
+
+      <!-- Boxes container -->
+      <div
+        class="container max-w-6xl px-4 my-8 md:mx-auto md:flex-row space-y-4"
+      >
+        <!-- Box 1-->
+        <div
+          class="flex flex-col justify-center max-w-6xl md:flex-row space-y-4 md:space-y-0 md:space-x-4"
+        >
+          <div
+            class="border shadow-lg border-cyan-300 px-4 py-8 rounded-xl hover:scale-95 hover:shadow-cyan-300"
+          >
+            <h1 class="mb-4 font-serif font-bold">Motion graphics</h1>
+            <p class="text-cyan-50">
+              Whether you’re halfway through the editing process, or you haven’t
+              even started, our post production services can put the finishing
+              touches.
+            </p>
+          </div>
+          <div
+            class="border shadow-lg border-cyan-300 px-4 py-8 rounded-xl hover:scale-95 hover:shadow-cyan-300"
+          >
+            <h1 class="mb-4 font-serif font-bold">Scriptwriting and editing</h1>
+            <p class="text-cyan-50">
+              Whether you’re halfway through the editing process, or you haven’t
+              even started, our post production services can put the finishing
+              touches.s.
+            </p>
+          </div>
+        </div>
+
+        <!-- Box 2 -->
+        <div
+          class="container flex flex-col justify-center mx-auto max-w-6xl md:flex-row space-y-4 md:space-y-0 md:space-x-4"
+        >
+          <div
+            class="border shadow-lg border-cyan-300 px-4 py-8 rounded-xl hover:scale-95 hover:shadow-cyan-300"
+          >
+            <h1 class="mb-4 font-serif font-bold">Motion graphics</h1>
+            <p class="text-cyan-50">
+              Whether you’re halfway through the editing process, or you haven’t
+              even started, our post production services can put the finishing
+              touches.
+            </p>
+          </div>
+          <div
+            class="border shadow-lg border-cyan-300 px-4 py-8 rounded-xl hover:scale-95 hover:shadow-cyan-300"
+          >
+            <h1 class="mb-4 font-serif font-bold">Scriptwriting and editing</h1>
+            <p class="text-cyan-50">
+              Whether you’re halfway through the editing process, or you haven’t
+              even started, our post production services can put the finishing
+              touches.s.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--Grid Image Section  -->
+    <section id="gallery">
+      <div
+        class="grid grid-cols-1 md:grid-cols-4 gap-3 mx-2 transition-all duration-150 mt-24"
+      >
+        <div class="md:col-span-2 h-80 hover:scale-105">
+          <img
+            src="images/grid-image-1.jpg"
+            alt=""
+            class="w-full h-full object-cover rounded-lg"
+          />
+        </div>
+
+        <div class="h-80 relative group hover:scale-105">
+          <img
+            src="images/grid-image-2.jpg"
+            alt=""
+            class="w-full h-full object-cover rounded-lg"
+          />
+          <div
+            class="absolute translate-x-[10000px] group-hover:translate-x-0 transition-transform duration-20 py-2 px-4 text-center bottom-0 bg-black left-0 right-0 h-16 text-white z-10 opacity-50 md:text-start"
+          >
+            <h1 class="font-bold font-serif">VIP Auto Tires & Services</h1>
+            <p class="font-thin text-gray-300">e Commerce /Magento</p>
+          </div>
+        </div>
+
+        <div class="md:row-span-2 relative group">
+          <img
+            src="images/grid-image-3.jpg"
+            alt=""
+            class="w-full h-full object-cover rounded-lg"
+          />
+          <div class="grid-content">
+            <h1 class="font-bold font-serif">VIP Auto Tires & Services</h1>
+            <p class="font-thin text-gray-300">e Commerce /Magento</p>
+          </div>
+        </div>
+
+        <div class="relative group md:row-span-1 hover:scale-105">
+          <img
+            src="images/grid-image-4.jpg"
+            alt=""
+            class="w-full h-full object-cover rounded-lg"
+          />
+
+          <div class="grid-content">
+            <h1 class="font-bold font-serif">VIP Auto Tires & Services</h1>
+            <p class="font-thin text-gray-300">e Commerce /Magento</p>
+          </div>
+        </div>
+
+        <div class="md:col-span-2 h-80 hover:scale-105">
+          <img
+            src="images/grid-image-5.jpg"
+            alt=""
+            class="w-full h-full object-cover rounded-lg"
+          />
+        </div>
+
+        <div class="relative group md:col-span-2 h-80 hover:scale-105">
+          <img
+            src="images/grid-image-6.jpg"
+            alt=""
+            class="w-full h-full object-cover rounded-lg"
+          />
+          <div class="grid-content">
+            <h1 class="font-bold font-serif">VIP Auto Tires & Services</h1>
+            <p class="font-thin text-gray-300">e Commerce /Magento</p>
+          </div>
+        </div>
+
+        <div class="md:col-span-2 h-80 hover:scale-105">
+          <img
+            src="images/grid-image-7.jpg"
+            alt=""
+            class="relative w-full h-full object-cover rounded-lg"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog">
+      <div class="container max-6xl mx-auto my-32">
+        <!-- Blog Header -->
+        <div
+          class="flex flex-col justify-center items-center text-white uppercase tracking-widest space-y-4"
+        >
+          <p class="font-normal font-alata">Our Blog</p>
+          <div class="space-y-4">
+            <h1 class="text-4xl text-gray-200">blog Update</h1>
+            <div class="border-b-4 border-cyan-300"></div>
+          </div>
+        </div>
+
+        <div
+          class="flex flex-col items-center justify-center p-3 mx-auto mt-12 space-y-4 max-w-5xl md:flex-row md:space-y-0 md:space-x-8 md:p-0"
+        >
+          <!-- Box 1 -->
+          <div
+            class="flex flex-col text-start items-center border border-gray-800 p-8 space-y-4"
+          >
+            <h4 class="text-2xl font-serif font-bold">
+              What Makes Users Want to Share a Video on Social Media?
+            </h4>
+            <p class="text-gray-400">
+              We recently launched a new website for a Vital client and wanted
+              to share some of the cool features we were able...
+            </p>
+          </div>
+          <!-- Box 2 -->
+          <div
+            class="flex flex-col text-start items-center border border-gray-800 p-8 space-y-4 md:relative md:top-3"
+          >
+            <h4 class="text-2xl font-serif font-bold">
+              What Makes Users Want to Share a Video on Social Media?
+            </h4>
+            <p class="text-gray-400">
+              We recently launched a new website for a Vital client and wanted
+              to share some of the cool features we were able...
+            </p>
+          </div>
+
+          <!-- Box 3 -->
+          <div
+            class="flex flex-col text-start items-center border border-gray-800 p-8 space-y-4 md:relative md:top-6"
+          >
+            <h4 class="text-2xl font-serif font-bold">
+              What Makes Users Want to Share a Video on Social Media?
+            </h4>
+            <p class="text-gray-400">
+              We recently launched a new website for a Vital client and wanted
+              to share some of the cool features we were able...
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer  -->
+    <footer class="bg-black py-20">
+      <div class="container max-w-6xl mx-auto pl-4 pr-4">
+        <!-- Logo & social container-->
+
+        <div
+          class="flex flex-col justify-center text-center items-start space-y-4 border-b border-gray-800 py-4 md:flex-row md:justify-between"
+        >
+          <!-- logo -->
+          <div>
+            <h1 class="logo text-2xl text-gray-300">Videography</h1>
+          </div>
+
+          <!-- Social -->
+          <div
+            class="flex items-center justify-center z-20 text-white space-x-4"
+          >
+            <i class="fa-brands fa-facebook hover:scale-150 cursor-pointer"></i>
+            <i
+              class="fa-brands fa-x-twitter hover:scale-150 cursor-pointer"
+            ></i>
+            <i class="fa-brands fa-github hover:scale-150 cursor-pointer"></i>
+            <i
+              class="fa-brands fa-instagram hover:scale-150 cursor-pointer"
+            ></i>
+          </div>
+        </div>
+
+        <div
+          class="flex flex-col justify-center items-start mt-4 md:justify-between md:flex-row"
+        >
+          <!-- About Flex -->
+          <div class="flex flex-col space-y-2 mb-4">
+            <h1 class="text-xl font-serif font-bold text-gray-300">About</h1>
+            <p class="text-gray-300 text-start md:w-72">
+              Formed in 2006 by Matt Hobbs and Cael Jones, Videoprah is an
+              award-winning, full-service production company specializing.
+            </p>
+          </div>
+
+          <!-- Who we are Flex -->
+          <div class="flex flex-col space-y-2 mb-4">
+            <h1 class="text-xl font-serif font-bold text-gray-300">
+              Who we are
+            </h1>
+            <div class="flex flex-col text-gray-300">
+              <a href="#">Team</a>
+              <a href="#">Carrers</a>
+              <a href="#">Contact us</a>
+              <a href="#">Locations</a>
+            </div>
+          </div>
+          <!-- Our Work flex -->
+          <div class="flex flex-col space-y-2 text-gray-300">
+            <h1 class="text-xl font-serif font-bold">Our work</h1>
+
+            <div class="flex flex-col">
+              <a href="#">Team</a>
+              <a href="#">Carrers</a>
+              <a href="#">Contact us</a>
+              <a href="#">Locations</a>
+            </div>
+          </div>
+        </div>
+        <!-- Newsletter -->
+        <div
+          class="flex flex-col justify-center items center space-y-2 text-gray-300 mx-auto mt-4 mb-3"
+        >
+          <h1 class="text-xl font-serif font-bold">Newsletter</h1>
+          <p class="">
+            Videoprah is an award-winning, full-service production company
+            specializing.
+          </p>
+        </div>
+        <input
+          type="text"
+          placeholder="Email"
+          class="bg-none w-full p-4 bg-transparent border border-gray-500 rounded-sm focus:outline-none"
+        />
+      </div>
+    </footer>
+  </body>
+</html>
